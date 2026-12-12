@@ -1,0 +1,11 @@
+# trained weights and generated artefacts are not distributed
+*.safetensors
+*.pt
+*.bin
+tokenizer.json
+tokenizer_config.json
+train_summary.json
+data/
+pycode/
+.pytest_cache/
+__pycache__/

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.python-version
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Training artifacts (weights are not distributed; see models/.gitignore)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+ckpt/
+checkpoints/
+runs/
+wandb/
+lightning_logs/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+
+# Kaggle / credentials (never commit)
+kaggle.json
+.kaggle/
+*.token
+secrets*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
